@@ -38,7 +38,37 @@ An online student verification system validating institutional details using reg
 
 ---
 
-## Getting Started
+## 🧪 Testing
+
+The project includes a **comprehensive test suite** covering all three modules:
+
+| Module | Tests | What's Tested |
+|--------|-------|---------------|
+| **Resume Extractor** | 30 tests | Name extraction, emails, mobile numbers, skills, experience years, eligibility logic |
+| **Product Search** | 23 tests | All 5 search modes (exact, prefix, suffix, partial, case-insensitive), history/reporting |
+| **University Registration** | 49 tests | All 5 validation fields, registration workflow, display/report generation |
+
+**Total: 102 tests** — run them locally:
+
+```bash
+# Install dev dependencies
+pip install -e ".[dev]"
+
+# Run all tests
+python -m pytest tests/ -v
+
+# Run with coverage
+python -m pytest tests/ --cov=.
+```
+
+## ⚙️ CI/CD
+
+Every push and pull request to `main` triggers an automated CI pipeline via **GitHub Actions**:
+
+- **Lint** — `ruff check` and `ruff format --check` on Python 3.11
+- **Test** — Full test suite runs on Python 3.11 and 3.12 with coverage reporting
+
+The CI enforces code quality before any merge to `main`.
 
 ### Prerequisites
 
