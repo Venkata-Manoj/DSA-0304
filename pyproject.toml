@@ -19,6 +19,10 @@ dev = [
     "ruff>=0.5",
 ]
 
+[tool.setuptools]
+py-modules = ["app", "resume_extractor", "product_search", "university_registration"]
+packages = []
+
 [tool.ruff]
 target-version = "py310"
 line-length = 120
