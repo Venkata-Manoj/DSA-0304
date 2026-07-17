@@ -1,9 +1,9 @@
 import pandas as pd
 import streamlit as st
 
-from product_search import SAMPLE_PRODUCTS, ProductSearchSystem
-from resume_extractor import SAMPLE_RESUMES, ResumeExtractor
-from university_registration import SAMPLE_REGISTRATIONS, UniversityRegistrationSystem
+from CO1.product_search import SAMPLE_PRODUCTS, ProductSearchSystem
+from CO1.resume_extractor import SAMPLE_RESUMES, ResumeExtractor
+from CO1.university_registration import SAMPLE_REGISTRATIONS, UniversityRegistrationSystem
 
 st.set_page_config(page_title="Regex Lab Experiments Dashboard", page_icon="🔍", layout="wide")
 
