@@ -16,6 +16,9 @@ __pycache__/
 *.swp
 *.swo
 
+# Hermes agent workspace
+.hermes/
+
 # MyPy cache
 .mypy_cache/
 
