@@ -35,3 +35,6 @@ coverage.xml
 dist/
 *.egg-info/
 *.egg
+
+# Others
+experiments.txt
